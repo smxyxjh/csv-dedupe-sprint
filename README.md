@@ -9,7 +9,7 @@ Original entry for the make.fun bounty above.
 ## Run
 
 ```bash
-node main.mjs
+node main.ts
 ```
 
 Writes deduplicated CSV files to `/output/`.
